@@ -1,1 +1,0 @@
-A smart Resume Analyzer
